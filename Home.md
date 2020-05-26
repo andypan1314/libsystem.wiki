@@ -63,3 +63,5 @@ git clone https://github.com/woooosz/libsystem
 从性能影响方面考虑，还有改善的空间，可以将Dash运行状态板上面的统计统计数据使用Redis或Memcache进行缓存处理，有效减轻数据库的负荷。
 从数据库性能优化中，很多服务器端中的SQL语句还有待优化，诸如避免使用『*』，用『>=』替代『>』等，这些小技巧在服务器端代码设计后才学到，因此没有机会在这个系统去应用。
 如果并发量再大一些，可以考虑引入PHP+Redis消息队列的机制，实现瞬时流量的削峰的效果。
+
+https://github.com/Woooosz/libsystem/wiki
